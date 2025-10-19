@@ -1,0 +1,58 @@
+.hello{
+    display:grid;
+    align-items: center;
+    background-color: brown;
+
+}
+
+
+body{
+    padding-top: 100px;
+    justify-content: center;
+    display:grid;
+    align-items: center;
+    background:linear-gradient(to right, #00f7ff, #d9ff00);
+
+}
+.forms-container{
+    text-align: center;
+
+    
+}
+
+.submitmo:hover{
+    background-color:green;
+    color:aliceblue;
+    transition: background-color 1.3s ease;
+}
+
+.forms{
+    
+    display:grid;
+    align-items: center;
+
+
+    justify-content: center;
+    width: 300px; /* Adjust the width of the form as needed */
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+
+p{
+    text-align: center;
+
+    color:aqua;
+}
+
+.boby{
+    
+    background: linear-gradient(to right, #ff0000, #0000ff); /* Red to Blue gradient */
+    
+    box-shadow: 0 0 20px rgb(0, 0, 0);
+    padding: top 500px;;
+    
+      
+}
